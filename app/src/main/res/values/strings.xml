@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lemonade</string>
+    <string name="tap_the_empty_glass_to_start_again">Tap the empty glass to start again</string>
+    <string name="empty_glass">Empty glass</string>
+</resources>
